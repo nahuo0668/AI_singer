@@ -1,0 +1,39 @@
+# virtual environment / interpreters
+.env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# pretrained weights and datasets: too large for git
+pretrained_models/
+data/
+song_data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+
+# tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# scratch / experiment output
+_scratch/
+*.log
+serve.in.log
+serve.out.log
+serve.err.log
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
